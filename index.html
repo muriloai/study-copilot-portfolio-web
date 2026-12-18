@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio web construído com HTML5, CSS3 e JavaScript com apoio do Microsoft Copilot." />
+  <title>Portfólio Web | HTML, CSS &amp; JavaScript</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#topo">DevPortfolio</a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+        aria-label="Abrir menu de navegação"
+      >
+        ☰
+      </button>
+
+      <nav id="menu-principal" class="site-nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section id="topo" class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">Foundational Web Page Construction</p>
+        <h1>Desenvolvimento Web com foco em clareza, acessibilidade e responsividade</h1>
+        <p class="lead">
+          Projeto de portfólio estruturado com HTML semântico, CSS responsivo e JavaScript interativo,
+          revisado para avaliação por pares.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projetos">Ver projetos</a>
+          <a class="btn btn-secondary" href="#contato">Entrar em contato</a>
+        </div>
+      </div>
+
+      <figure class="hero-media">
+        <img
+          src="./assets/avatar.webp"
+          alt="Ilustração geométrica minimalista representando um desenvolvedor em ambiente de trabalho"
+          width="320"
+          height="320"
+        />
+        <figcaption>Interface pronta para GitHub Pages</figcaption>
+      </figure>
+    </section>
+
+    <section id="sobre" class="section container">
+      <h2>Sobre</h2>
+      <p>
+        Este site reúne práticas fundamentais de front-end: marcação acessível, tokens visuais em CSS,
+        layout adaptável a diferentes larguras de tela e interações sem dependências externas.
+      </p>
+    </section>
+
+    <section id="projetos" class="section container">
+      <div class="section-header">
+        <h2>Projetos</h2>
+        <div class="filters" role="group" aria-label="Filtrar projetos por categoria">
+          <button type="button" class="filter-btn is-active" data-filter="all">Todos</button>
+          <button type="button" class="filter-btn" data-filter="web">Web</button>
+          <button type="button" class="filter-btn" data-filter="ui">UI</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-category="web">
+          <h3>Landing Page Semântica</h3>
+          <p>Estrutura HTML5 com landmarks, foco visível e formulário acessível.</p>
+          <span class="tag">HTML • Acessibilidade</span>
+        </article>
+
+        <article class="card" data-category="ui">
+          <h3>Sistema de Cards Responsivo</h3>
+          <p>Grade adaptável com CSS Grid, variáveis e contraste validado.</p>
+          <span class="tag">CSS • Grid</span>
+        </article>
+
+        <article class="card" data-category="web">
+          <h3>Filtro e Validação Client-Side</h3>
+          <p>Interatividade em JavaScript puro com feedback em tempo real.</p>
+          <span class="tag">JavaScript • DOM</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="section container">
+      <h2>Contato</h2>
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" required autocomplete="name" />
+        </div>
+
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required autocomplete="email" />
+        </div>
+
+        <div class="field">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Portfólio Web • Publicado via GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
